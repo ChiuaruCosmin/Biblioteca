@@ -1,0 +1,77 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="BibliotecaDataSet" targetNamespace="http://tempuri.org/BibliotecaDataSet.xsd" xmlns:mstns="http://tempuri.org/BibliotecaDataSet.xsd" xmlns="http://tempuri.org/BibliotecaDataSet.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections />
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="BibliotecaDataSet" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:EnableTableAdapterManager="true" msprop:Generator_DataSetName="BibliotecaDataSet" msprop:Generator_UserDSName="BibliotecaDataSet">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="Edituri" msprop:Generator_TableClassName="EdituriDataTable" msprop:Generator_TableVarName="tableEdituri" msprop:Generator_RowChangedName="EdituriRowChanged" msprop:Generator_TablePropName="Edituri" msprop:Generator_RowDeletingName="EdituriRowDeleting" msprop:Generator_RowChangingName="EdituriRowChanging" msprop:Generator_RowEvHandlerName="EdituriRowChangeEventHandler" msprop:Generator_RowDeletedName="EdituriRowDeleted" msprop:Generator_RowClassName="EdituriRow" msprop:Generator_UserTableName="Edituri" msprop:Generator_RowEvArgName="EdituriRowChangeEvent">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="EdituraId" msdata:AutoIncrement="true" msdata:AutoIncrementSeed="1" msprop:Generator_ColumnVarNameInTable="columnEdituraId" msprop:Generator_ColumnPropNameInRow="EdituraId" msprop:Generator_ColumnPropNameInTable="EdituraIdColumn" msprop:Generator_UserColumnName="EdituraId" type="xs:int" />
+              <xs:element name="Nume" msprop:Generator_ColumnVarNameInTable="columnNume" msprop:Generator_ColumnPropNameInRow="Nume" msprop:Generator_ColumnPropNameInTable="NumeColumn" msprop:Generator_UserColumnName="Nume" type="xs:string" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="Carti" msprop:Generator_TableClassName="CartiDataTable" msprop:Generator_TableVarName="tableCarti" msprop:Generator_RowChangedName="CartiRowChanged" msprop:Generator_TablePropName="Carti" msprop:Generator_RowDeletingName="CartiRowDeleting" msprop:Generator_RowChangingName="CartiRowChanging" msprop:Generator_RowEvHandlerName="CartiRowChangeEventHandler" msprop:Generator_RowDeletedName="CartiRowDeleted" msprop:Generator_RowClassName="CartiRow" msprop:Generator_UserTableName="Carti" msprop:Generator_RowEvArgName="CartiRowChangeEvent">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="CarteId" msdata:AutoIncrement="true" msdata:AutoIncrementSeed="1" msprop:Generator_ColumnVarNameInTable="columnCarteId" msprop:Generator_ColumnPropNameInRow="CarteId" msprop:Generator_ColumnPropNameInTable="CarteIdColumn" msprop:Generator_UserColumnName="CarteId" type="xs:int" />
+              <xs:element name="Titlu" msprop:Generator_ColumnVarNameInTable="columnTitlu" msprop:Generator_ColumnPropNameInRow="Titlu" msprop:Generator_ColumnPropNameInTable="TitluColumn" msprop:Generator_UserColumnName="Titlu" type="xs:string" />
+              <xs:element name="AnPublicare" msprop:Generator_ColumnVarNameInTable="columnAnPublicare" msprop:Generator_ColumnPropNameInRow="AnPublicare" msprop:Generator_ColumnPropNameInTable="AnPublicareColumn" msprop:Generator_UserColumnName="AnPublicare" type="xs:int" />
+              <xs:element name="Descriere" msprop:Generator_ColumnVarNameInTable="columnDescriere" msprop:Generator_ColumnPropNameInRow="Descriere" msprop:Generator_ColumnPropNameInTable="DescriereColumn" msprop:Generator_UserColumnName="Descriere" type="xs:string" minOccurs="0" />
+              <xs:element name="EdituraId" msprop:Generator_ColumnVarNameInTable="columnEdituraId" msprop:Generator_ColumnPropNameInRow="EdituraId" msprop:Generator_ColumnPropNameInTable="EdituraIdColumn" msprop:Generator_UserColumnName="EdituraId" type="xs:int" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="Autori" msprop:Generator_TableClassName="AutoriDataTable" msprop:Generator_TableVarName="tableAutori" msprop:Generator_RowChangedName="AutoriRowChanged" msprop:Generator_TablePropName="Autori" msprop:Generator_RowDeletingName="AutoriRowDeleting" msprop:Generator_RowChangingName="AutoriRowChanging" msprop:Generator_RowEvHandlerName="AutoriRowChangeEventHandler" msprop:Generator_RowDeletedName="AutoriRowDeleted" msprop:Generator_RowClassName="AutoriRow" msprop:Generator_UserTableName="Autori" msprop:Generator_RowEvArgName="AutoriRowChangeEvent">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="AutorId" msdata:AutoIncrement="true" msdata:AutoIncrementSeed="1" msprop:Generator_ColumnVarNameInTable="columnAutorId" msprop:Generator_ColumnPropNameInRow="AutorId" msprop:Generator_ColumnPropNameInTable="AutorIdColumn" msprop:Generator_UserColumnName="AutorId" type="xs:int" />
+              <xs:element name="NumeComplet" msprop:Generator_ColumnVarNameInTable="columnNumeComplet" msprop:Generator_ColumnPropNameInRow="NumeComplet" msprop:Generator_ColumnPropNameInTable="NumeCompletColumn" msprop:Generator_UserColumnName="NumeComplet" type="xs:string" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="CarteAutori" msprop:Generator_TableClassName="CarteAutoriDataTable" msprop:Generator_TableVarName="tableCarteAutori" msprop:Generator_RowChangedName="CarteAutoriRowChanged" msprop:Generator_TablePropName="CarteAutori" msprop:Generator_RowDeletingName="CarteAutoriRowDeleting" msprop:Generator_RowChangingName="CarteAutoriRowChanging" msprop:Generator_RowEvHandlerName="CarteAutoriRowChangeEventHandler" msprop:Generator_RowDeletedName="CarteAutoriRowDeleted" msprop:Generator_RowClassName="CarteAutoriRow" msprop:Generator_UserTableName="CarteAutori" msprop:Generator_RowEvArgName="CarteAutoriRowChangeEvent">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="CarteId" msdata:AutoIncrementSeed="1" msprop:Generator_ColumnVarNameInTable="columnCarteId" msprop:Generator_ColumnPropNameInRow="CarteId" msprop:Generator_ColumnPropNameInTable="CarteIdColumn" msprop:Generator_UserColumnName="CarteId" type="xs:int" />
+              <xs:element name="AutorId" msdata:AutoIncrementSeed="1" msprop:Generator_ColumnVarNameInTable="columnAutorId" msprop:Generator_ColumnPropNameInRow="AutorId" msprop:Generator_ColumnPropNameInTable="AutorIdColumn" msprop:Generator_UserColumnName="AutorId" type="xs:int" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+    <xs:unique name="Constraint1">
+      <xs:selector xpath=".//mstns:Edituri" />
+      <xs:field xpath="mstns:EdituraId" />
+    </xs:unique>
+    <xs:unique name="Carti_Constraint1" msdata:ConstraintName="Constraint1">
+      <xs:selector xpath=".//mstns:Carti" />
+      <xs:field xpath="mstns:CarteId" />
+    </xs:unique>
+    <xs:unique name="Autori_Constraint1" msdata:ConstraintName="Constraint1">
+      <xs:selector xpath=".//mstns:Autori" />
+      <xs:field xpath="mstns:AutorId" />
+    </xs:unique>
+    <xs:keyref name="CarteAutori_Carti" refer="Carti_Constraint1" msprop:rel_Generator_UserChildTable="CarteAutori" msprop:rel_Generator_ChildPropName="GetCarteAutoriRows" msprop:rel_Generator_UserRelationName="CarteAutori_Carti" msprop:rel_Generator_RelationVarName="relationCarteAutori_Carti" msprop:rel_Generator_UserParentTable="Carti" msprop:rel_Generator_ParentPropName="CartiRow">
+      <xs:selector xpath=".//mstns:CarteAutori" />
+      <xs:field xpath="mstns:CarteId" />
+    </xs:keyref>
+    <xs:keyref name="CarteAutori_Autori" refer="Autori_Constraint1" msprop:rel_Generator_UserChildTable="CarteAutori" msprop:rel_Generator_ChildPropName="GetCarteAutoriRows" msprop:rel_Generator_UserRelationName="CarteAutori_Autori" msprop:rel_Generator_RelationVarName="relationCarteAutori_Autori" msprop:rel_Generator_UserParentTable="Autori" msprop:rel_Generator_ParentPropName="AutoriRow" msdata:DeleteRule="None">
+      <xs:selector xpath=".//mstns:CarteAutori" />
+      <xs:field xpath="mstns:AutorId" />
+    </xs:keyref>
+    <xs:keyref name="Carti_Edituri" refer="Constraint1" msprop:rel_Generator_UserChildTable="Carti" msprop:rel_Generator_ChildPropName="GetCartiRows" msprop:rel_Generator_UserRelationName="Carti_Edituri" msprop:rel_Generator_RelationVarName="relationCarti_Edituri" msprop:rel_Generator_UserParentTable="Edituri" msprop:rel_Generator_ParentPropName="EdituriRow">
+      <xs:selector xpath=".//mstns:Carti" />
+      <xs:field xpath="mstns:EdituraId" />
+    </xs:keyref>
+  </xs:element>
+</xs:schema>

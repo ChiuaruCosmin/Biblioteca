@@ -1,0 +1,6 @@
+C:\Users\Cosmin\Desktop\Biblioteca\Biblioteca.UI\Biblioteca.DataSet\bin\Debug\Biblioteca.DataSet.dll
+C:\Users\Cosmin\Desktop\Biblioteca\Biblioteca.UI\Biblioteca.DataSet\bin\Debug\Biblioteca.DataSet.pdb
+C:\Users\Cosmin\Desktop\Biblioteca\Biblioteca.UI\Biblioteca.DataSet\obj\Debug\Biblioteca.DataSet.csproj.CoreCompileInputs.cache
+C:\Users\Cosmin\Desktop\Biblioteca\Biblioteca.UI\Biblioteca.DataSet\obj\Debug\Biblioteca.DataSet.dll
+C:\Users\Cosmin\Desktop\Biblioteca\Biblioteca.UI\Biblioteca.DataSet\obj\Debug\Biblioteca.DataSet.pdb
+C:\Users\Cosmin\Desktop\Biblioteca\Biblioteca.UI\Biblioteca.DataSet\obj\Debug\Biblioteca.DataSet.csproj.AssemblyReference.cache

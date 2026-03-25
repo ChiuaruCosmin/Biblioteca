@@ -1,0 +1,12 @@
+C:\Users\Cosmin\Desktop\Biblioteca\Biblioteca.UI\Biblioteca.BusinessTier\bin\Debug\Biblioteca.BusinessTier.dll
+C:\Users\Cosmin\Desktop\Biblioteca\Biblioteca.UI\Biblioteca.BusinessTier\bin\Debug\Biblioteca.BusinessTier.pdb
+C:\Users\Cosmin\Desktop\Biblioteca\Biblioteca.UI\Biblioteca.BusinessTier\bin\Debug\Biblioteca.DataSet.dll
+C:\Users\Cosmin\Desktop\Biblioteca\Biblioteca.UI\Biblioteca.BusinessTier\bin\Debug\Biblioteca.DataTier.dll
+C:\Users\Cosmin\Desktop\Biblioteca\Biblioteca.UI\Biblioteca.BusinessTier\bin\Debug\Biblioteca.DataSet.pdb
+C:\Users\Cosmin\Desktop\Biblioteca\Biblioteca.UI\Biblioteca.BusinessTier\bin\Debug\Biblioteca.DataTier.pdb
+C:\Users\Cosmin\Desktop\Biblioteca\Biblioteca.UI\Biblioteca.BusinessTier\obj\Debug\Biblioteca.BusinessTier.csproj.AssemblyReference.cache
+C:\Users\Cosmin\Desktop\Biblioteca\Biblioteca.UI\Biblioteca.BusinessTier\obj\Debug\Biblioteca.BusinessTier.csproj.CoreCompileInputs.cache
+C:\Users\Cosmin\Desktop\Biblioteca\Biblioteca.UI\Biblioteca.BusinessTier\obj\Debug\Biblioteca.BusinessTier.csproj.CopyComplete
+C:\Users\Cosmin\Desktop\Biblioteca\Biblioteca.UI\Biblioteca.BusinessTier\obj\Debug\Biblioteca.BusinessTier.dll
+C:\Users\Cosmin\Desktop\Biblioteca\Biblioteca.UI\Biblioteca.BusinessTier\obj\Debug\Biblioteca.BusinessTier.pdb
+C:\Users\Cosmin\Desktop\Biblioteca\Biblioteca.UI\Biblioteca.BusinessTier\bin\Debug\Biblioteca.DataTier.dll.config
